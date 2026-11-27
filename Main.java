@@ -28,7 +28,6 @@ public class Main {
             System.out.println("3. eliminar empleado por ID");
             System.out.println("4. mostrar todos los empleados (Inorden)");
             System.out.println("5. salir");
-            System.out.println("prueba");
             System.out.print("elige una opción: ");
             opcion = sc.nextInt();
 
